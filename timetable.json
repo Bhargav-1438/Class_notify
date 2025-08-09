@@ -1,0 +1,52 @@
+ {
+    "Monday": [
+        {"subject": "JP Lab", "start": "08:20", "end": "10:10"},
+        {"subject": "ADSAA", "start": "10:20", "end": "11:10"},
+        {"subject": "P&S", "start": "11:20", "end": "12:10"},
+        {"subject": "DLCO", "start": "13:00", "end": "13:50"},
+        {"subject": "Python", "start": "14:00", "end": "14:50"},
+        {"subject": "AL-1", "start": "15:00", "end": "15:50"}
+    ],
+    "Tuesday": [
+        {"subject": "Python Lab", "start": "08:20", "end": "10:10"},
+        {"subject": "Java", "start": "10:20", "end": "11:10"},
+        {"subject": "MEFA", "start": "11:20", "end": "12:10"},
+        {"subject": "P&S", "start": "13:00", "end": "13:50"},
+        {"subject": "DLCO", "start": "14:00", "end": "14:50"},
+        {"subject": "AL-2", "start": "15:00", "end": "15:50"}
+    ],
+    "Wednesday": [
+        {"subject": "Java", "start": "08:20", "end": "09:10"},
+        {"subject": "P&S", "start": "09:20", "end": "10:10"},
+        {"subject": "Java", "start": "10:20", "end": "11:10"},
+        {"subject": "ADSAA", "start": "11:20", "end": "12:10"},
+        {"subject": "DLCO", "start": "13:00", "end": "13:50"},
+        {"subject": "Python", "start": "14:00", "end": "14:50"},
+        {"subject": "MEFA", "start": "15:00", "end": "15:50"}
+    ],
+    "Thursday": [
+        {"subject": "ADSAA", "start": "08:20", "end": "09:10"},
+        {"subject": "MEFA", "start": "09:20", "end": "10:10"},
+        {"subject": "Java", "start": "10:20", "end": "11:10"},
+        {"subject": "REASONING", "start": "11:20", "end": "12:10"},
+        {"subject": "VERBAL", "start": "13:00", "end": "13:50"},
+        {"subject": "DLCO", "start": "14:00", "end": "14:50"},
+        {"subject": "P&S", "start": "15:00", "end": "15:50"}
+    ],
+    "Friday": [
+        {"subject": "P&S", "start": "08:20", "end": "09:10"},
+        {"subject": "QUANT", "start": "09:20", "end": "10:10"},
+        {"subject": "MEFA", "start": "10:20", "end": "11:10"},
+        {"subject": "Python", "start": "11:20", "end": "12:10"},
+        {"subject": "ADSAA", "start": "13:00", "end": "13:50"},
+        {"subject": "CLUBS", "start": "14:00", "end": "15:50"}
+    ],
+    "Saturday": [
+        {"subject": "MEFA", "start": "08:20", "end": "09:10"},
+        {"subject": "JAVA", "start": "09:20", "end": "10:10"},
+        {"subject": "ADSAA LAB", "start": "10:20", "end": "12:10"},
+        {"subject": "COUNS", "start": "13:00", "end": "13:50"},
+        {"subject": "ADSAA", "start": "14:00", "end": "14:50"},
+        {"subject": "DLCO", "start": "15:00", "end": "15:50"}
+    ]
+}
