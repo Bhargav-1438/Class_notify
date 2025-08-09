@@ -34,23 +34,33 @@ def index():
         return render_template("form.html")
     return render_template("index.html")
 
-@app.route("/register", methods=["POST"])
+@app.route('/register', methods=['POST'])
 def register():
-    name = request.form.get("name").strip()
-    phone = request.form.get("phone").strip()
-    
-    # Check for duplicate phone
-    with open(CONTACTS_FILE, 'r') as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-            if row['phone'] == phone:
-                return render_template("success.html", message="Already registered.")
-    
-    with open(CONTACTS_FILE, 'a', newline='') as file:
-        writer = csv.writer(file)
-        writer.writerow([name, phone])
+    name = request.form['name']
+    phone = request.form['phone']
 
-    return render_template("success.html", message="Registration successful!")
+    # Save to CSV
+    file_exists = os.path.isfile('contacts.csv')
+    with open('contacts.csv', 'a', newline='') as file:
+        writer = csv.DictWriter(file, fieldnames=['name', 'phone'])
+        if not file_exists:
+            writer.writeheader()
+        writer.writerow({'name': name, 'phone': phone})
+
+    # Print to logs (for Render dashboard)
+    print(f"✅ New registration saved: {name}, {phone}")
+
+    return f"""
+    <html>
+    <body style="font-family: Arial; text-align: center; margin-top: 50px;">
+        <h2>✅ Successfully Registered!</h2>
+        <p>Name: {name}</p>
+        <p>Phone: {phone}</p>
+        <a href="/">Go Back</a>
+    </body>
+    </html>
+    """
+
 
 # Send SMS function
 def send_sms(to, body):
